@@ -52,7 +52,8 @@
 | النظام | المكان |
 |---|---|
 | صفحة التسويق | studio.nivay.store (Lovable، والمالك يضغط Publish) |
-| بوت واتساب | n8n، ولوحة تحكمه في `/admin` بمشروع Vercel `remix-of-pixel-perfect-50` (library.nivay.store) |
+| بوت واتساب | دالة Supabase `whatsapp-webhook` (مشروع Nivay Library). **الرد الآلي موقوف بقرار المالك (٢ ديسمبر ٢٠٢٦):** القيمة الافتراضية لـ`wa_contacts.mode` صارت `human`، فالرسائل تنحفظ وتظهر في صندوق اللوحة بدون رد آلي. اللوحة: library.nivay.store/admin |
+| الرقم الأساسي | واتساب بزنس (تطبيق). ما يظهر في اللوحة إلا إذا انربط بالـAPI بطريقة Coexistence من Meta Business |
 | ذاكرة العميلات | مشروع Vercel `nivay-client-memory`. الرابط الشغّال: nivay-client-memory.vercel.app. ⚠️ clients.nivay.store ما يشتغل لأن سجل CNAME ناقص في DNS (Namecheap) |
 | أرشيف العميلات | مستودع GitHub خاص `NIVAY-Clients`. لا نحفظ أسماء الطالبات ولا بيانات الدفع |
 
